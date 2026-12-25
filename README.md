@@ -2,7 +2,7 @@
 
 A 32-bit single-cycle RISC-V processor in Verilog, supporting 23 instructions.
 
-![Block diagram](Documents/Data Path.jpg)
+![Block diagram](Documents/Data_Path.jpg)
 
 ## Testing
 - Instruction test: all 23 instructions, 0 errors, 52 cycles
