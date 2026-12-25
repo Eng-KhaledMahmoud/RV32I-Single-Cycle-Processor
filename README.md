@@ -10,6 +10,3 @@ A 32-bit single-cycle RISC-V processor in Verilog, supporting 23 instructions.
 
 ## Tools
 Verilog, Questa
-
-## Team 9
-EECG241, Cairo University. My part: Immediate Generator and multiplexers.
