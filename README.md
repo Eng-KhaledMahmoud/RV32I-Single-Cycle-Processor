@@ -58,6 +58,3 @@ These tests demonstrate the processor's functionality across individual instruct
 - **Verilog HDL:** Hardware description and processor implementation.
 - **Questa:** RTL simulation and verification.
 - **RISC-V RV32I ISA:** Instruction set architecture.
-**Project Status:** Completed
-
-**Implementation Language:** Verilog HDL
