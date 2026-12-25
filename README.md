@@ -26,6 +26,13 @@ The main stages of instruction execution are:
 4. **Memory Access (MEM):** Handles data memory read and write operations when required.
 5. **Write Back (WB):** Writes the execution or memory result back to the register file.
 
+## Datapath Diagram
+
+The following diagram illustrates the processor's datapath, showing the main
+components and how data flows between them during instruction execution.
+
+![RV32I Single-Cycle Processor Datapath](Documents/Data_Path.jpg)
+
 ## Verification and Testing
 The processor was tested using dedicated Verilog testbenches to verify both individual instruction execution and complete programs.
 
